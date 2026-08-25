@@ -2,22 +2,19 @@
 
 Welcome to my profile!
 
-<img src="static/fire.gif" width="20%" />
+<a href="#readme"><img src="static/tag.gif" width="14" /></a> I've been coding in [![TypeScript](https://img.shields.io/badge/TypeScript-3178C7?logo=typescript&logoColor=FEFFFF)](#readme) & [![Python](https://img.shields.io/badge/Python-FFDC53?logo=python&logoColor=326B9B)](#readme) for 5+ years
 
-<img src="static/tag.gif" width="14" /> I've been coding in TS and Python primarily for over 4 years
+<a href="#readme"><img src="static/tag.gif" width="14" /></a> I'm now learning AI engineering (RAG / MCP, agentic workflows)
 
-<img src="static/tag.gif" width="14" /> I'm learning Go and C at the moment
+Here I do casual fun stuff like FOSS tooling and everyday scripts.
 
-<img src="static/tag.gif" width="14" /> I'm a BASH enthusiast
-
-I'm currently working on Device Intelligence and Fraud Prevention solutions on Web and Native Mobile.
+<img src="static/coding2.gif" width="30%" />
 
 ```
 "It seems that perfection is attained, not when there is nothing more to add,
 but when there is nothing more to take away." — Antoine de Saint-Exupéry
 ```
 
-<img src="static/coding2.gif" width="50%" />
 
 <!--
 **bbfodor/bbfodor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
