@@ -1,6 +1,4 @@
-## Hi, I'm Bálint Fodor 👋
-
-Welcome to my profile!
+## Welcome 👋
 
 <a href="#readme"><img src="static/tag.gif" width="14" /></a> I've been coding in [![TypeScript](https://img.shields.io/badge/TypeScript-3178C7?logo=typescript&logoColor=FEFFFF)](#readme) & [![Python](https://img.shields.io/badge/Python-FFDC53?logo=python&logoColor=326B9B)](#readme) for 5+ years
 
